@@ -1,0 +1,8 @@
+{
+  "name": "vicio",
+  "integrations": {
+    "capacitor": {}
+  },
+  "type": "react-vite",
+  "id": "ecf9027b"
+}
